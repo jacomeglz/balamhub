@@ -1,0 +1,23 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "balamhub",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    // El Worker corre primero para poder redirigir subdominios y enviar /python a la PHCS.
+    "run_worker_first": true
+  },
+  // Worker de Python Hyper Cheat Sheet (repo python-hyper-cheatsheet). Debe existir antes del primer deploy de este.
+  "services": [
+    { "binding": "PHCS", "service": "python-hyper-cheatsheet" }
+  ],
+  "routes": [
+    { "pattern": "balamhub.com", "custom_domain": true },
+    { "pattern": "www.balamhub.com", "custom_domain": true },
+    { "pattern": "python.balamhub.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}
