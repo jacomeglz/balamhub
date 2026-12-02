@@ -3,6 +3,8 @@
   "name": "balamhub",
   "main": "src/worker.js",
   "compatibility_date": "2026-11-01",
+  // Necesario para que Workers Builds publique vistas previas de ramas (npx wrangler preview).
+  "previews": {},
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
