@@ -1,0 +1,5 @@
+# Copia este archivo como .dev.vars para probar en local. En producción, captura estas
+# variables en Cloudflare: Workers & Pages → balamhub → Settings → Variables and Secrets.
+RESPONSABLE_NOMBRE="Nombre completo del responsable"
+RESPONSABLE_DOMICILIO="Calle y número, colonia, alcaldía o municipio, C.P., estado"
+RESPONSABLE_CORREO="privacidad@balamhub.com"

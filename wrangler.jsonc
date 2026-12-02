@@ -19,5 +19,7 @@
     { "pattern": "www.balamhub.com", "custom_domain": true },
     { "pattern": "python.balamhub.com", "custom_domain": true }
   ],
+  // Conserva las variables capturadas en el panel (datos del responsable del aviso de privacidad).
+  "keep_vars": true,
   "observability": { "enabled": true }
 }

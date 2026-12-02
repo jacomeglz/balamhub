@@ -17,6 +17,13 @@ Toda la lógica está en `src/worker.js` (unas 40 líneas). No hay build: lo que
 - Texto y tarjetas de proyectos: `public/index.html`. Cada tarjeta lleva **estado** (Exploración, Prototipo, En uso, Archivado) y **fecha de actualización**, como pide el manual. Actualízalas a mano al publicar cambios.
 - Logo: SVG calcados del PNG del manual de identidad, en `brand/` (isotipo, horizontal y horizontal para fondo oscuro; el texto "Balam Hub" está en Montserrat Bold convertida a trazos). En la landing el isotipo va en línea dentro de `public/index.html` y toma sus colores de las variables CSS, así cambia solo entre modo claro y oscuro. `public/favicon.svg` es el isotipo blanco sobre #171717.
 
+## Aviso de privacidad
+
+- Aviso integral: `public/privacidad/index.html` (cubre la landing y las utilidades bajo el dominio, como `/python/`). Página sobria: una sola fuente y sin negritas.
+- Aviso simplificado (banner discreto abajo): `public/aviso.css` + `public/aviso.js`, y el bloque `#bh-aviso` en `public/index.html`. La PHCS carga los mismos archivos desde `/aviso.css` y `/aviso.js`, y comparte la marca de "visto" (`balamhub-aviso-visto-v1`), así que cerrarlo en un lado lo cierra en los dos.
+- **Datos del responsable fuera del repo:** el Worker rellena los elementos `data-resp="nombre|domicilio|correo"` con las variables `RESPONSABLE_NOMBRE`, `RESPONSABLE_DOMICILIO` y `RESPONSABLE_CORREO`. Captúralas en Cloudflare → Workers & Pages → `balamhub` → Settings → Variables and Secrets (tipo *Secret*, para que ningún deploy las borre). Si faltan, la página muestra `[pendiente]`. Para local, copia `.dev.vars.example` como `.dev.vars`.
+- Si el aviso cambia de forma importante: actualiza la fecha en la página y sube la versión de la clave en `aviso.js` para que el banner se vuelva a mostrar.
+
 ## Probar en local
 
 ```bash

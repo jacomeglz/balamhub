@@ -30,6 +30,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/aviso.css">
   <style>
     :root {
       --negro: #171717;
@@ -137,6 +138,8 @@
     .mail:hover { text-decoration: underline; }
 
     footer { border-top: 1px solid var(--line); padding: 24px 0 40px; font-size: 13px; color: var(--muted); }
+    footer a { color: var(--muted); text-underline-offset: 2px; }
+    footer a:hover { color: var(--text); }
     footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; }
 
     @media (max-width: 560px) {
@@ -219,9 +222,17 @@
   <footer>
     <div class="wrap">
       <span>© 2026 Balam <span class="hub">Hub</span> · Hecho en México</span>
-      <span>balamhub.com</span>
+      <span><a href="/privacidad/">Aviso de privacidad</a></span>
     </div>
   </footer>
+  <div class="bh-aviso" id="bh-aviso" role="region" aria-label="Aviso de privacidad simplificado" data-nosnippet hidden>
+    <p class="bh-aviso-linea">Balam Hub no usa cookies propias; los anuncios de Google sí pueden usarlas.</p>
+    <button type="button" data-cerrar-aviso>Entendido</button>
+    <details><summary>Aviso de privacidad simplificado</summary>
+      <p>Responsable: <span data-resp="nombre">[pendiente]</span>, <span data-resp="domicilio">[pendiente]</span>. Datos: técnicos de navegación (IP, dispositivo) y, en páginas con anuncios, cookies publicitarias de Google y sus socios. Finalidades: mostrar el sitio y medir su uso (necesarias); mostrar y medir publicidad (no necesaria). Para limitarla: <a href="https://adssettings.google.com" rel="noopener" target="_blank">Configuración de anuncios de Google</a> o bloquea cookies en tu navegador. <a href="/privacidad/">Aviso de privacidad integral</a>.</p>
+    </details>
+  </div>
+  <script src="/aviso.js" defer></script>
   <script>
     (function () {
       var root = document.documentElement;
