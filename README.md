@@ -15,7 +15,7 @@ Toda la lógica está en `src/worker.js` (unas 40 líneas). No hay build: lo que
 ## Editar la landing
 
 - Texto y tarjetas de proyectos: `public/index.html`. Cada tarjeta lleva **estado** (Exploración, Prototipo, En uso, Archivado) y **fecha de actualización**, como pide el manual. Actualízalas a mano al publicar cambios.
-- Logo: el isotipo va como SVG en línea dentro de `public/index.html` (sus colores salen de las variables CSS, así funciona en claro y oscuro). Los SVG originales de la marca están en `brand/`; `public/favicon.svg` es el favicon oscuro.
+- Logo: SVG calcados del PNG del manual de identidad, en `brand/` (isotipo, horizontal y horizontal para fondo oscuro; el texto "Balam Hub" está en Montserrat Bold convertida a trazos). En la landing el isotipo va en línea dentro de `public/index.html` y toma sus colores de las variables CSS, así cambia solo entre modo claro y oscuro. `public/favicon.svg` es el isotipo blanco sobre #171717.
 
 ## Probar en local
 
