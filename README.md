@@ -15,7 +15,7 @@ Toda la lógica está en `src/worker.js` (unas 40 líneas). No hay build: lo que
 ## Editar la landing
 
 - Texto y tarjetas de proyectos: `public/index.html`. Cada tarjeta lleva **estado** (Exploración, Prototipo, En uso, Archivado) y **fecha de actualización**, como pide el manual. Actualízalas a mano al publicar cambios.
-- Logo: `public/img/iso-light.png` (fondo claro) e `iso-dark.png` (modo oscuro). Están recortados del manual; si tienes el SVG original, reemplázalos.
+- Logo: el isotipo va como SVG en línea dentro de `public/index.html` (sus colores salen de las variables CSS, así funciona en claro y oscuro). Los SVG originales de la marca están en `brand/`; `public/favicon.svg` es el favicon oscuro.
 
 ## Probar en local
 

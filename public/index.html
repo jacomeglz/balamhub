@@ -14,6 +14,7 @@
   <meta property="og:description" content="Taller de herramientas web, utilidades y experimentos con IA hechos desde México.">
   <meta property="og:url" content="https://balamhub.com/">
   <meta property="og:image" content="https://balamhub.com/icon-512.png">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,10 +33,10 @@
       --muted: var(--gris);
       --line: #E5E5E5;
       --logo-word: var(--negro);
+      --iso-body: var(--negro);
       --font: 'Montserrat', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
     }
-    .iso-dark { display: none; }
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: var(--negro);
@@ -44,9 +45,8 @@
         --muted: #A3A3A3;
         --line: #2E2E2E;
         --logo-word: #FFFFFF;
+      --iso-body: #4A4A4A;
       }
-      .iso-light { display: none; }
-      .iso-dark { display: block; }
     }
     *, *::before, *::after { box-sizing: border-box; }
     html { -webkit-text-size-adjust: 100%; }
@@ -65,7 +65,10 @@
     header { border-bottom: 1px solid var(--line); }
     .bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 72px; }
     .logo { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; padding: 8px 0; }
-    .logo img { height: 36px; width: auto; }
+    .iso { height: 40px; width: auto; display: block; }
+    .iso .b { fill: var(--iso-body); }
+    .iso .h { fill: var(--bg); }
+    .iso .a { fill: var(--naranja); }
     .logo span { font-weight: 700; font-size: 22px; letter-spacing: -0.02em; color: var(--logo-word); white-space: nowrap; }
     .logo b, .hub { color: var(--naranja); font-weight: 700; }
     nav a { color: var(--muted); text-decoration: none; font-weight: 500; font-size: 15px; margin-left: 20px; }
@@ -115,7 +118,7 @@
     @media (max-width: 560px) {
       nav { display: none; }
       .hero { padding-top: 40px; padding-bottom: 32px; }
-      .logo img { height: 30px; }
+      .iso { height: 34px; }
       .logo span { font-size: 19px; }
     }
   </style>
@@ -124,8 +127,7 @@
   <header>
     <div class="wrap bar">
       <a class="logo" href="/" aria-label="Balam Hub, inicio">
-        <img class="iso-light" src="/img/iso-light.png" width="160" height="124" alt="">
-        <img class="iso-dark" src="/img/iso-dark.png" width="160" height="124" alt="">
+        <svg class="iso" viewBox="16 13 110 115" width="44" height="46" aria-hidden="true" focusable="false"><path class="b" d="M 18,78 C 17,62 23,48 35,37 L 28,15 C 41,18 49,23 57,29 C 70,24 83,27 94,35 C 106,44 111,56 111,66 L 124,77 L 116,81 L 112,92 C 108,100 99,104 89,102 L 78,98 C 70,105 63,114 58,126 C 54,115 49,108 41,104 C 29,98 21,90 18,78 Z"/><path class="h" d="M 35,37 L 31,23 C 39,25 46,30 51,35 C 44,34 39,35 35,37 Z"/><path class="h" d="M 52,47 C 62,38 76,37 87,43 L 101,54 C 89,50 79,48 70,49 C 62,49 57,48 52,47 Z"/><path class="h" d="M 75,57 C 85,55 94,59 101,65 L 108,74 L 97,73 C 91,69 84,65 75,57 Z"/><path class="h" d="M 91,83 L 111,83 C 108,91 102,95 94,94 L 82,90 Z"/><path class="a" d="M 37,39 C 42,35 47,34 53,35 L 48,41 C 44,40 40,40 37,39 Z"/><path class="a" d="M 61,55 C 73,49 86,51 96,59 L 102,65 C 91,59 82,57 73,58 C 68,58 64,57 61,55 Z"/><path class="h" d="M 25,65 C 33,57 43,53 53,53 C 45,59 39,66 36,75 C 34,83 35,91 41,99 C 30,93 24,82 25,65 Z"/></svg>
         <span>Balam <b>Hub</b></span>
       </a>
       <nav aria-label="Secciones">
