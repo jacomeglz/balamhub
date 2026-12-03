@@ -1,5 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://balamhub.com/</loc></url>
   <url><loc>https://balamhub.com/python/</loc></url>
+  <url>
+    <loc>https://balamhub.com/servicios-ingenieria/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://balamhub.com/servicios-ingenieria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://balamhub.com/en/engineering-services/"/>
+  </url>
+  <url>
+    <loc>https://balamhub.com/en/engineering-services/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://balamhub.com/servicios-ingenieria/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://balamhub.com/en/engineering-services/"/>
+  </url>
 </urlset>
