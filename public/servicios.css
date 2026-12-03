@@ -103,7 +103,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 footer .links { display: flex; flex-wrap: wrap; gap: 8px 16px; }
 
 @media (max-width: 560px) {
-  nav { display: none; }
+  .bar { min-height: 0; padding-top: 8px; }
+  nav { order: 3; flex-basis: 100%; margin-left: 0; display: flex; gap: 20px; overflow-x: auto; padding: 4px 0 10px; }
+  nav a { margin-left: 0; font-size: 14px; padding: 6px 0; }
   .lang { margin-left: 0; }
   .hero { padding-top: 36px; padding-bottom: 36px; }
   .iso { height: 34px; }
