@@ -24,6 +24,25 @@ Toda la lógica está en `src/worker.js` (unas 40 líneas). No hay build: lo que
 - **Datos del responsable fuera del repo:** el Worker rellena los elementos `data-resp="nombre|domicilio|correo"` con las variables `RESPONSABLE_NOMBRE`, `RESPONSABLE_DOMICILIO` y `RESPONSABLE_CORREO`. Captúralas en Cloudflare → Workers & Pages → `balamhub` → Settings → Variables and Secrets (tipo *Secret*, para que ningún deploy las borre). Si faltan, la página muestra `[pendiente]`. Para local, copia `.dev.vars.example` como `.dev.vars`.
 - Si el aviso cambia de forma importante: actualiza la fecha en la página y sube la versión de la clave en `aviso.js` para que el banner se vuelva a mostrar.
 
+## Imágenes para compartir (og:image)
+
+Vista previa de 1200×630 que muestran WhatsApp, LinkedIn, X y Facebook al compartir un enlace. Los PNG viven en `public/og/` y se generan a partir de plantillas HTML en `og/` (fuentes Montserrat y JetBrains Mono de Google Fonts, logo de `brand/`).
+
+| Imagen | Páginas |
+|---|---|
+| `og/balamhub.png` | `/` y `/privacidad/` |
+| `og/servicios-es.png` | `/servicios-ingenieria/` |
+| `og/servicios-en.png` | `/en/engineering-services/` |
+
+Para regenerarlas después de cambiar una plantilla (Playwright no es dependencia del sitio; se usa solo aquí):
+
+```bash
+npx -y playwright@1 install chromium   # una sola vez
+NODE_PATH=$(npm root -g) node og/generar.mjs   # o con playwright instalado en el proyecto
+```
+
+Después de publicar, si una red social sigue mostrando la vista previa vieja, se refresca con su depurador (Facebook Sharing Debugger o LinkedIn Post Inspector).
+
 ## Probar en local
 
 ```bash

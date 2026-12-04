@@ -1,0 +1,21 @@
+/* Estilo común de las imágenes para compartir (1200×630). Solo se usa al generar los PNG. */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { width: 1200px; height: 630px; }
+body {
+  font-family: 'Montserrat', sans-serif; color: #F5F5F5; background: #171717;
+  background-image:
+    linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px);
+  background-size: 40px 40px; background-position: -1px -1px;
+  position: relative; overflow: hidden;
+}
+.marco { position: absolute; inset: 0; padding: 64px 72px 56px; display: flex; flex-direction: column; }
+.barra { position: absolute; left: 0; top: 0; bottom: 0; width: 12px; background: #F58220; }
+.logo { height: 76px; width: auto; align-self: flex-start; }
+.tag { font-family: 'JetBrains Mono', ui-monospace, monospace; font-size: 22px; color: #a3a3a3; margin-top: auto; letter-spacing: .01em; }
+.tag i { font-style: normal; color: #F58220; }
+h1 { font-size: 62px; line-height: 1.08; font-weight: 800; letter-spacing: -0.025em; margin-top: 18px; max-width: 18ch; }
+h1 em { font-style: normal; color: #F58220; }
+.pie { display: flex; justify-content: space-between; align-items: center; margin-top: 40px; padding-top: 22px;
+       border-top: 1px solid #333; font-size: 22px; color: #a3a3a3; font-weight: 500; }
+.pie b { color: #F5F5F5; font-weight: 700; }
